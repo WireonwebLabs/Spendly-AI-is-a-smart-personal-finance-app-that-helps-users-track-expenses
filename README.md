@@ -1,8 +1,8 @@
-# Spendly AI: Expense Tracker, Budget Planner & AI Receipt Scanner for Android
+<img width="288" height="592" alt="image" src="https://github.com/user-attachments/assets/58c7b210-b9c1-4267-8ac7-c312a3490a4c" /># Spendly AI: Expense Tracker, Budget Planner & AI Receipt Scanner for Android
 
 **Spendly AI** is a smart personal finance app for Android. Track expenses, scan receipts with AI, manage your monthly budget, analyze spending and reach your savings goals.
 
-[**Download APK (v1.0.1)**](https://github.com/WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses/releases/download/1.0.1/spendly.apk) · [Website](https://wireonweblabs.netlify.app/app/spendly)
+[**Download Spendly AI APK](https://github.com/WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses/releases) · [Website](https://wireonweblabs.netlify.app/app/spendly)
 
 <p align="center">
   <img width="288" height="592" alt="image" src="https://github.com/user-attachments/assets/72060506-e7e0-4d7d-95cb-1592c416db52" />
